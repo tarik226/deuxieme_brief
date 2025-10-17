@@ -1,0 +1,38 @@
+--platfome ETHOS UNTAMED
+  jeu fictionel ou le hero sauve le monde des ennemis et sauve lui meme a l'aide d'un companion qui a des caracteristiques et des armes
+  develope par un equipe emirates , aziz fait partie de cette equipe
+
+
+--les outils utilisees 
+  figma pour la realisation des maquettes hi-fi qui illustrent comment le site a la fin doit ressemble 
+  figma pour la realisation des maquettes lo-fi qui montrent ou chaque elements se place au site comprenant les photos , les textes et les buttons 
+  github project qui affiche l'ensemble des taches a realiser dans un projet ou un sprint en indiquant leur etat a faire , en realisation et realise
+
+--les technologies utilisees
+  html5
+  css3
+  methodologie agile
+
+--la structure de projet 
+  weapon.html
+  companian.html
+  friends.html
+  pack.html
+  style.css
+  assets/img
+
+--la planification des taches 
+  documentation sur les user stories et defintion of done
+  realistion des user stories pour le joueur et le designer
+  documentation sur la platforme FIGMA pour realistion des maquettes HI-FI et LO-FI 
+  realisation des maquettes HI-FI et LO-FI pour la page pack
+  realisation de html pour les 4 pages (companian,weapon,friends et pack)
+  realisation de css pour les 4 pages 
+  soumettre le projet en tant que rendu individuel sur la plateforme simplon 
+
+--les supports 
+  Comment je code INCROYABLEMENT VITE dans VS Code - Tutoriel Emmet
+  Tutoriel Figma UI Design : démarrez en seulement 24 minutes !
+  CSS ONLY Modals Tutorial - CSS Popups
+  Font Awesome
+  w3school image property
